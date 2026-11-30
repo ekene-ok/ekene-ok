@@ -18,6 +18,7 @@ Most projects use fictional companies and made-up data, so no real customer or e
 | [Marketing Workflows](https://github.com/ekene-ok/marketing-workflows) | How can a marketing team use AI writing tools it can trust? | Automatic checks caught all 112 planted rule breaks. Claims still need a person to review them |
 | [Campaign Uplift Targeting](https://github.com/ekene-ok/campaign-uplift-targeting) | Is sending each customer a personalised email worth it? | Not for email: one good email to everyone gets almost all the benefit. [Try the live app](https://ekene-uplift-targeting.streamlit.app/) |
 | [SaaS Cross-Sell Playbook](https://github.com/ekene-ok/saas-cross-sell-playbook) | Is selling add-ons where the revenue is? | No. Add-ons are worth about $12K a year; keeping new fiber customers is worth $611K |
+| [Health Ad Compliance Checker](https://github.com/ekene-ok/health-ad-compliance-checker) | Will this health ad get rejected, or break the law? | It flags rule-breaking wording with no false alarms, but caught half of new rule breaks, so a person still reads every ad |
 | [Funnel and Attribution Audit](https://github.com/ekene-ok/funnel-attribution-audit) | Can leaders trust which marketing channels get credit? | Only 38% of sales opportunities were credited correctly; one channel worth $1.16M showed as $0 |
 
 ### Keeping and growing customers
@@ -25,6 +26,7 @@ Most projects use fictional companies and made-up data, so no real customer or e
 | Project | The question | What I found |
 |---|---|---|
 | [Trial Activation Milestone](https://github.com/ekene-ok/trial-activation-milestone) | Which free-trial action best predicts paying, and how fast? | Sending a first invoice by day 3: those trials pay at about 40%, against 9% for trials that never do |
+| [Customer ROI Model](https://github.com/ekene-ok/customer-roi-model) | Can we show each customer the value they get, and does it help keep them? | Customers who get 3x or more back renew at 85% or higher, against 45% under 1x. [Try the live app](https://ekene-customer-roi.streamlit.app/) |
 | [Customer Health Score](https://github.com/ekene-ok/customer-health-score) | Does our health score warn us before customers leave? | A better score spots 45% of the revenue that later leaves, up from 26% |
 
 ### Launches and operations
@@ -32,6 +34,7 @@ Most projects use fictional companies and made-up data, so no real customer or e
 | Project | The question | What I found |
 |---|---|---|
 | [GTM Launch Playbook](https://github.com/ekene-ok/gtm-launch-playbook) | How do you run a product launch across teams, and know if it worked? | The launch hit 3 of 4 goals, but sales-led customers waited 4.5 days for access and missed all four |
+| [HubSpot Lifecycle and Routing](https://github.com/ekene-ok/hubspot-lifecycle-routing) | Do new leads reach the right salesperson fast enough? | Stricter scoring and automatic routing got 78% of leads contacted within a day, up from 30%, for about 177 more customers a year |
 | [CRM Data Hygiene Audit](https://github.com/ekene-ok/crm-data-hygiene-audit) | Can sales and marketing trust their customer database? | Most missed leads were never assigned to anyone, and 46% of the sales forecast was stale |
 
 ### Strategy and planning
