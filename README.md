@@ -26,7 +26,7 @@ Most projects use fictional companies and made-up data, so no real customer or e
 | Project | The question | What I found |
 |---|---|---|
 | [Trial Activation Milestone](https://github.com/ekene-ok/trial-activation-milestone) | Which free-trial action best predicts paying, and how fast? | Sending a first invoice by day 3: those trials pay at about 40%, against 9% for trials that never do |
-| [Customer ROI Model](https://github.com/ekene-ok/customer-roi-model) | Can we show each customer the value they get, and does it help keep them? | Customers who get 3x or more back renew at 85% or higher, against 45% under 1x. [Try the live app](https://ekene-customer-roi.streamlit.app/) |
+| [Customer ROI Model](https://github.com/ekene-ok/customer-roi-model) | Can we show each customer the value they get, and does it help keep them? | Customers who get 3x or more back renew at 85% or higher, against 45% under 1x. [Try the live app](https://customer-roi-model.streamlit.app/) |
 | [Customer Health Score](https://github.com/ekene-ok/customer-health-score) | Does our health score warn us before customers leave? | A better score spots 45% of the revenue that later leaves, up from 26% |
 
 ### Launches and operations
