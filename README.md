@@ -37,6 +37,7 @@ Most projects use fictional companies and made-up data, so no real customer or e
 | [Marketing Lead Leakage](https://github.com/ekene-ok/marketing-lead-leakage) | How much revenue is lost in marketing leads nobody works? | 28% of leads were never followed up, worth about $7.3M a year; two sales teams hold 41% of it |
 | [Marketing Lead Onboarding](https://github.com/ekene-ok/marketing-lead-onboarding) | Does training new reps on marketing leads change how they work them? | Trained reps worked 22 more of every 100 leads within a day and turned about 4 more into sales |
 | [HubSpot Lifecycle and Routing](https://github.com/ekene-ok/hubspot-lifecycle-routing) | Do new leads reach the right salesperson fast enough? | Stricter scoring and automatic routing got 78% of leads contacted within a day, up from 30%, for about 177 more customers a year |
+| [New ARR Forecast and Quota Model](https://github.com/ekene-ok/new-arr-forecast-and-quota-model) | Will the sales team hit its new ARR target this quarter? | Probably not. A forecast based on how deals really close lands $224K short, missing by 6% on past quarters against 40% for the CRM default. Two January hires make next year's plan likely |
 | [CRM Data Hygiene Audit](https://github.com/ekene-ok/crm-data-hygiene-audit) | Can sales and marketing trust their customer database? | Most missed leads were never assigned to anyone, and 46% of the sales forecast was stale |
 
 ### Strategy and planning
