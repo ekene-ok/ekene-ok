@@ -21,6 +21,7 @@ Most projects use fictional companies and made-up data, so no real customer or e
 | [SaaS Cross-Sell Playbook](https://github.com/ekene-ok/saas-cross-sell-playbook) | Is selling add-ons where the revenue is? | No. Add-ons are worth about $12K a year; keeping new fiber customers is worth $611K |
 | [Buying Signal Agent](https://github.com/ekene-ok/buying-signal-agent) | Can an AI agent spot small businesses ready to buy, from what they post? | On test posts, it found all 54 buyers with one false alarm, cutting reading from 3.9 posts per buyer to 1.0. Runs in Python or n8n |
 | [Health Ad Compliance Checker](https://github.com/ekene-ok/health-ad-compliance-checker) | Will this health ad get rejected, or break the law? | It flags rule-breaking wording with no false alarms, but caught half of new rule breaks, so a person still reads every ad |
+| [Advertiser Activation Triggers](https://github.com/ekene-ok/advertiser-activation-triggers) | When should an ad platform message a new advertiser? | Messages sent when advertisers got stuck led to 56% more first campaigns that work than emails on set days, with 62% fewer sends. Set-day emails added launches that rarely worked |
 | [Funnel and Attribution Audit](https://github.com/ekene-ok/funnel-attribution-audit) | Can leaders trust which marketing channels get credit? | Only 38% of sales opportunities were credited correctly; one channel worth $1.16M showed as $0 |
 
 ### Keeping and growing customers
@@ -49,6 +50,8 @@ Most projects use fictional companies and made-up data, so no real customer or e
 | Project | The question | What I found |
 |---|---|---|
 | [Pricing and Discount Analysis](https://github.com/ekene-ok/pricing-discount-analysis) | Where is our price leaking? | Discounts gave away 18% of list price without keeping customers longer; three fixes are worth $3.9M to $7.3M a year |
+| [BNPL Launch Economics](https://github.com/ekene-ok/bnpl-launch-economics) | Who should a pay-over-time lender approve when it launches in a new country? | The middle of three approval rules made 29% more profit per application than the strictest, and a missed first payment flagged most losses months early. [Try the live simulator](https://ekene-ok.github.io/bnpl-launch-economics/) |
+| [New Vertical Launch Case](https://github.com/ekene-ok/new-vertical-launch-case) | Which renter task should an AI agent take on next, and what should it cost? | It depends on the city: leasing leads in 13 fast-moving metros and maintenance in the 7 slowest. Price on staff time saved, which owners can check in the first month |
 | [Business Review Agent](https://github.com/ekene-ok/business-review-agent) | Can an AI assistant draft a weekly business review leaders can trust? | It caught every problem of 30% or more and never reported a number it couldn't verify |
 | [Market Entry Investment Case](https://github.com/ekene-ok/market-entry-investment-case) | Should a delivery app launch in Atlantic Canada? | Halifax only, and only if delivery costs stay near $9 an order. [Try the live app](https://ekene-market-entry.streamlit.app/) |
 | [City Expansion Scorecard](https://github.com/ekene-ok/city-expansion-scorecard) | Where should an online marketplace launch next? | Five cities stand out; start by recruiting local sellers, which cuts delivery times by about a week |
