@@ -10,7 +10,7 @@ Most projects use fictional companies and made-up data, so no real customer or e
 
 ## Start here
 
-Six projects that show how I work on revenue: getting leads to the right person, trusting the numbers, forecasting and paying the team, and keeping customers.
+Seven projects that show how I work on revenue: getting leads to the right person, trusting the numbers, forecasting and paying the team, and keeping customers.
 
 | Project | The question | What I found |
 |---|---|---|
@@ -19,6 +19,7 @@ Six projects that show how I work on revenue: getting leads to the right person,
 | [Funnel and Attribution Audit](https://github.com/ekene-ok/funnel-attribution-audit) | Can leaders trust which marketing channels get credit? | Only 38% of sales opportunities were credited correctly; one channel worth $1.16M showed as $0 |
 | [Marketing Lead Leakage](https://github.com/ekene-ok/marketing-lead-leakage) | How much revenue is lost in marketing leads nobody works? | 28% of leads were never followed up, worth about $7.3M a year; two sales teams hold 41% of it |
 | [Customer Health Score](https://github.com/ekene-ok/customer-health-score) | Does our health score warn us before customers leave, and who should account managers call? | A better score spots 45% of the revenue that later leaves, up from 26%. If the team can call one account in five, ranking by risk and room to grow puts about $1.65M in play, 14% more than calling the biggest accounts. Includes renewal and expansion tracking (GRR and NRR) |
+| [Practitioner Referral Funnel](https://github.com/ekene-ok/practitioner-referral-funnel) | Where do practitioners stall between signing up and referring patients, and who should a small team call? | Two in three never refer after their free sample. Calling the practitioner types a call actually helps brings four times the extra referrals of calling the keenest, from the same number of calls |
 | [Customer Value Emails](https://github.com/ekene-ok/customer-value-emails) | Do "here's your value" emails keep customers? | Yes, but a third as much as open rates suggest. They help most the customers who rarely open them, worth about $894K a year |
 
 ## Revenue operations
