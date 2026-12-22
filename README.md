@@ -1,6 +1,6 @@
 # Hi, I'm Ekene Okafor
 
-I work in revenue operations and growth at B2B software companies. I've spent nearly six years in healthcare software, first getting clinics set up and keeping them happy, and now on a revenue growth team deciding which customers to go after and with what. I find where revenue is being lost or missed, test what actually changes it, and build the tools that help sales and marketing teams act on it. I have a Master of Management in Analytics from Ivey Business School and I'm based in Toronto.
+I work in revenue operations and growth at B2B software companies. I've spent nearly six years in healthcare software, first getting clinics set up and keeping them happy, and now on a Revenue Growth and Strategy team deciding which customers to go after and with what. I find where revenue is being lost or missed, test what actually changes it, and build the tools that help sales and marketing teams act on it. I have a Master of Management in Analytics from Ivey Business School and I'm based in Toronto.
 
 ## How to read my projects
 
