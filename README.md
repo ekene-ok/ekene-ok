@@ -1,74 +1,80 @@
 # Hi, I'm Ekene Okafor
 
-I work in revenue operations and growth at B2B software companies. I've spent nearly six years in healthcare software, first getting clinics set up and keeping them happy, and now on a Revenue Growth and Strategy team deciding which customers to go after and with what. I find where revenue is being lost or missed, test what actually changes it, and build the tools that help sales and marketing teams act on it. I have a Master of Management in Analytics from Ivey Business School and I'm based in Toronto.
+I like figuring out what's working, what isn't and what to change.
+
+I started out helping healthcare clinics get set up on new software. Now I work in Revenue Growth and Strategy, so I get to look at which customers we should go after, what we should offer them, and what the results are telling us. I did my Masters in Management, Analytics at Ivey, and I'm based in Toronto.
+
+**Want the fun version?** I turned six of my projects into a guessing game: **[ekene-ok.github.io](https://ekene-ok.github.io)**
 
 ## How to read my projects
 
-Each project answers one business question a leader might ask. Every project page starts with a plain-language summary: the question, what I found, a chart or two, and what I'd do. The technical detail and code sit in a section you can open at the bottom.
+Each project starts with one question a leader might ask. You'll see the question, what I found, a chart or two, and what I'd do about it, all in plain language. If you want the technical side, open the section at the bottom of each page.
 
-Most projects use fictional companies and made-up data, so no real customer or employer information is shared. A few use real public datasets, and each project says which.
+Most of these use made-up companies and made-up data, so nothing here comes from a real customer or employer. A few use real public data, and I say so when they do.
 
 ## Start here
 
-Seven projects that show how I work on revenue: getting leads to the right person, trusting the numbers, forecasting and paying the team, and keeping customers.
+If you only look at a few, look at these. They're about getting leads to the right person, trusting the numbers, forecasting and paying the team, and keeping customers.
 
 | Project | The question | What I found |
 |---|---|---|
-| [New ARR Forecast and Quota Model](https://github.com/ekene-ok/new-arr-forecast-and-quota-model) | Will the sales team hit its new ARR target, and how should next year's quotas and commission work? | Probably not this quarter: a forecast based on how deals really close lands $224K short, missing by 6% on past quarters against 40% for the CRM default. Two January hires make next year's plan likely, and paying higher commission rates on the full year costs less than half as much as paying them each quarter |
-| [HubSpot Lifecycle and Routing](https://github.com/ekene-ok/hubspot-lifecycle-routing) | Do new leads reach the right salesperson fast enough? | Stricter scoring and automatic routing got 78% of leads contacted within a day, up from 30%, for about 177 more customers a year |
-| [Funnel and Attribution Audit](https://github.com/ekene-ok/funnel-attribution-audit) | Can leaders trust which marketing channels get credit? | Only 38% of sales opportunities were credited correctly; one channel worth $1.16M showed as $0 |
-| [Marketing Lead Leakage](https://github.com/ekene-ok/marketing-lead-leakage) | How much revenue is lost in marketing leads nobody works? | 28% of leads were never followed up, worth about $7.3M a year; two sales teams hold 41% of it |
-| [Customer Health Score](https://github.com/ekene-ok/customer-health-score) | Does our health score warn us before customers leave, and who should account managers call? | A better score spots 45% of the revenue that later leaves, up from 26%. If the team can call one account in five, ranking by risk and room to grow puts about $1.65M in play, 14% more than calling the biggest accounts. Includes renewal and expansion tracking (GRR and NRR) |
-| [Practitioner Referral Funnel](https://github.com/ekene-ok/practitioner-referral-funnel) | Where do practitioners stall between signing up and referring patients, and who should a small team call? | Two in three never refer after their free sample. Calling the practitioner types a call actually helps brings four times the extra referrals of calling the keenest, from the same number of calls |
-| [Customer Value Emails](https://github.com/ekene-ok/customer-value-emails) | Do "here's your value" emails keep customers? | Yes, but a third as much as open rates suggest. They help most the customers who rarely open them, worth about $894K a year |
+| [New ARR Forecast and Quota Model](https://github.com/ekene-ok/new-arr-forecast-and-quota-model) | Will the sales team hit its target, and how should we set quotas and commission next year? | Probably not this quarter. When I looked at how deals really close, they land $224K short. My forecast missed by 6% on past quarters, and the CRM's missed by 40%. Hiring two reps in January makes next year's plan likely, and paying the higher commission rates on the full year costs less than half as much as paying them each quarter |
+| [HubSpot Lifecycle and Routing](https://github.com/ekene-ok/hubspot-lifecycle-routing) | Do new leads reach the right salesperson fast enough? | No, so I changed how leads get scored and who they go to. In a six-month simulation, 78% heard back within a day, up from 30%. That's about 177 more customers a year |
+| [Funnel and Attribution Audit](https://github.com/ekene-ok/funnel-attribution-audit) | Can leaders trust which marketing channels get the credit? | Not really. Only 38% of sales opportunities were credited to the right place, and one channel worth $1.16M was showing as $0 |
+| [Marketing Lead Leakage](https://github.com/ekene-ok/marketing-lead-leakage) | How much money are we losing on leads nobody works? | About $7.3M a year. 28% of leads never got a follow-up, and two sales teams hold 41% of what's lost |
+| [Customer Health Score](https://github.com/ekene-ok/customer-health-score) | Can we tell who's about to leave, and who should we call first? | Yes, a lot better than before. The new score spots 45% of the revenue that later leaves, up from 26%. If the team can only call one account in five, calling by risk and room to grow puts about $1.65M in play, 14% more than calling the biggest accounts. It tracks renewals and expansion too (GRR and NRR) |
+| [Practitioner Referral Funnel](https://github.com/ekene-ok/practitioner-referral-funnel) | Where do practitioners get stuck before they refer patients, and who should a small team call? | Two in three never refer after their free sample. I'd call the types of practitioners a call really helps, not the keenest ones. You get four times the extra referrals from the same number of calls |
+| [Customer Value Emails](https://github.com/ekene-ok/customer-value-emails) | Do "here's your value" emails keep customers? | Yes, but only a third as much as the open rates make it look. They help the people who rarely open them the most, and they're worth about $894K a year |
 
-## Revenue operations
-
-| Project | The question | What I found |
-|---|---|---|
-| [CRM Data Hygiene Audit](https://github.com/ekene-ok/crm-data-hygiene-audit) | Can sales and marketing trust their customer database? | Most missed leads were never assigned to anyone, and 46% of the sales forecast was stale |
-| [Territory and Quota Planning](https://github.com/ekene-ok/territory-quota-planning) | Are sales territories and quotas fair, and how would you redraw them? | Moving 25% of accounts and setting quotas half on potential lets the stronger rep finish ahead 70% of the time, up from 43%, at a cost of 2% to 8% of first-year sales |
-| [Marketing Lead Onboarding](https://github.com/ekene-ok/marketing-lead-onboarding) | Does training new reps on marketing leads change how they work them? | Trained reps worked 22 more of every 100 leads within a day and turned about 4 more into sales |
-| [Pricing and Discount Analysis](https://github.com/ekene-ok/pricing-discount-analysis) | Where is our price leaking? | Discounts gave away 18% of list price without keeping customers longer; three fixes are worth $3.9M to $7.3M a year |
-| [GTM Launch Playbook](https://github.com/ekene-ok/gtm-launch-playbook) | How do you run a product launch across teams, and know if it worked? | The launch hit 3 of 4 goals, but sales-led customers waited 4.5 days for access and missed all four |
-| [Stripe Billing Migration](https://github.com/ekene-ok/stripe-billing-migration) | How do you move 4,200 paying customers to Stripe without a missed or double charge? | 65% can move as they are; fixing the rest and moving in weekly waves timed to renewals gets everyone across in 11 weeks, with every charge matching to the cent |
-
-## Growth and retention
+## Revenue operations and strategy
 
 | Project | The question | What I found |
 |---|---|---|
-| [SaaS Cross-Sell Playbook](https://github.com/ekene-ok/saas-cross-sell-playbook) | Is selling add-ons where the revenue is? | No. Add-ons are worth about $12K a year; keeping new fiber customers is worth $611K |
-| [Customer ROI Model](https://github.com/ekene-ok/customer-roi-model) | Can we show each customer the value they get, and does it help keep them? | Customers who get 3x or more back renew at 85% or higher, against 45% under 1x. [Try the live app](https://customer-roi-model.streamlit.app/) |
-| [Trial Activation Milestone](https://github.com/ekene-ok/trial-activation-milestone) | Which free-trial action best predicts paying, and how fast? | Sending a first invoice by day 3: those trials pay at about 40%, against 9% for trials that never do |
-| [Campaign Uplift Targeting](https://github.com/ekene-ok/campaign-uplift-targeting) | Is sending each customer a personalised email worth it? | Not for email: one good email to everyone gets almost all the benefit. [Try the live app](https://ekene-uplift-targeting.streamlit.app/) |
-| [Advertiser Activation Triggers](https://github.com/ekene-ok/advertiser-activation-triggers) | When should an ad platform message a new advertiser? | Messages sent when advertisers got stuck led to 56% more first campaigns that work than emails on set days, with 62% fewer sends. Set-day emails added launches that rarely worked |
-| [Buying Signal Agent](https://github.com/ekene-ok/buying-signal-agent) | Can an AI agent spot small businesses ready to buy, from what they post? | On test posts, it found all 54 buyers with one false alarm, cutting reading from 3.9 posts per buyer to 1.0. Runs in Python or n8n |
+| [Used Car Pricing Playbook](https://github.com/ekene-ok/used-car-pricing-playbook) | What should each used car cost on day one, and which ones shouldn't be listed at all? | Deciding on day one which cars to list and pricing by type of car earns $7.5M a year from the same lot, compared to $3.4M. Choosing what not to list matters more than the price |
+| [Merchant Agreement Rollout](https://github.com/ekene-ok/merchant-agreement-rollout) | How do you move 2,400 merchants to a new agreement, and know the training worked? | Train the reps first. They got 25% of their merchants signed by week 6, and reps trained later got 13%. In the end, the biggest problem was merchants who never replied |
+| [CRM Data Hygiene Audit](https://github.com/ekene-ok/crm-data-hygiene-audit) | Can sales and marketing trust their customer database? | Not yet. Most of the missed leads were never given to anyone, and 46% of the sales forecast was out of date |
+| [Territory and Quota Planning](https://github.com/ekene-ok/territory-quota-planning) | Are sales territories and quotas fair, and how would you redraw them? | They weren't. Moving 25% of accounts and basing half of each quota on potential lets the stronger rep finish ahead 70% of the time, up from 43%. It does cost 2% to 8% of first-year sales |
+| [Marketing Lead Onboarding](https://github.com/ekene-ok/marketing-lead-onboarding) | If we train new reps on marketing leads, do they work them differently? | Yes. Trained reps got to 22 more of every 100 leads within a day, and turned about 4 more into sales |
+| [Pricing and Discount Analysis](https://github.com/ekene-ok/pricing-discount-analysis) | Where are we losing money on price? | Discounts gave away 18% of list price, and customers didn't stay any longer because of them. Three fixes are worth $3.9M to $7.3M a year |
+| [GTM Launch Playbook](https://github.com/ekene-ok/gtm-launch-playbook) | How do you run a launch across teams, and know if it worked? | This one hit 3 of its 4 goals. But customers who came through sales waited 4.5 days to get access, and that group missed all four |
+| [Stripe Billing Migration](https://github.com/ekene-ok/stripe-billing-migration) | How do you move 4,200 paying customers to Stripe without missing a charge or charging twice? | 65% can move as they are. I'd fix the rest and move people in weekly groups around their renewal dates. Everyone's across in 11 weeks, and every charge matches to the cent |
 
-## AI in revenue and marketing teams
+## Growth and keeping customers
 
 | Project | The question | What I found |
 |---|---|---|
-| [Business Review Agent](https://github.com/ekene-ok/business-review-agent) | Can an AI assistant draft a weekly business review leaders can trust? | It caught every problem of 30% or more and never reported a number it couldn't verify |
-| [Marketing Workflows](https://github.com/ekene-ok/marketing-workflows) | How can a marketing team use AI writing tools it can trust? | Automatic checks caught all 112 planted rule breaks. Claims still need a person to review them |
-| [Marketing AI Adoption](https://github.com/ekene-ok/marketing-ai-adoption) | Which marketing work should AI take on first, and do people actually change how they work? | 6 of 22 shared workflows hold half the time AI could give back; marketers with a check-in after their first win kept going, while most others drifted back |
-| [Health Ad Compliance Checker](https://github.com/ekene-ok/health-ad-compliance-checker) | Will this health ad get rejected, or break the law? | It flags rule-breaking wording with no false alarms, but caught half of new rule breaks, so a person still reads every ad |
+| [SaaS Cross-Sell Playbook](https://github.com/ekene-ok/saas-cross-sell-playbook) | Is selling add-ons where the money is? | No. Add-ons are worth about $12K a year. Keeping new fiber customers is worth $611K |
+| [Customer ROI Model](https://github.com/ekene-ok/customer-roi-model) | Can we show each customer what they're getting, and does it help keep them? | Customers who get back 3x or more renew at 85% or higher. Under 1x, it's 45%. [Try the live app](https://customer-roi-model.streamlit.app/) |
+| [Trial Activation Milestone](https://github.com/ekene-ok/trial-activation-milestone) | What makes a free trial turn into a customer? | Sending a first invoice by day 3. About 40% of those trials pay, compared to 9% for trials that never send one |
+| [Campaign Uplift Targeting](https://github.com/ekene-ok/campaign-uplift-targeting) | Is it worth sending each customer a different email? | Not for email. One good email to everyone gets you almost all of the benefit. [Try the live app](https://ekene-uplift-targeting.streamlit.app/) |
+| [Advertiser Activation Triggers](https://github.com/ekene-ok/advertiser-activation-triggers) | When should an ad platform message a new advertiser? | When they get stuck. That led to 56% more first campaigns that work than emails on set days, with 62% fewer messages. The set-day emails got people to launch, but those campaigns rarely worked |
+| [Buying Signal Agent](https://github.com/ekene-ok/buying-signal-agent) | Can AI spot small businesses that are ready to buy from what they post? | On test posts, yes. It found all 54 buyers with one false alarm, so you read 1 post per buyer instead of 3.9. It runs in Python or n8n |
 
-## Other business cases
+## Using AI at work
 
-Strategy questions from other industries, each with a clear recommendation:
+| Project | The question | What I found |
+|---|---|---|
+| [Business Review Agent](https://github.com/ekene-ok/business-review-agent) | Can AI draft a weekly business review that leaders can trust? | Yes, if it has to check its numbers. It caught every problem of 30% or more, and never reported a number it couldn't back up |
+| [Marketing Workflows](https://github.com/ekene-ok/marketing-workflows) | How can a marketing team use AI writing tools and trust what comes out? | Set up automatic checks. They caught all 112 mistakes I planted. You still need a person to look at the claims |
+| [Marketing AI Adoption](https://github.com/ekene-ok/marketing-ai-adoption) | What should marketing use AI for first, and will people stick with it? | Start small. 6 of the 22 shared workflows hold half the time AI could give back. People who got a check-in after their first win kept going, and most of the others drifted back |
+| [Health Ad Compliance Checker](https://github.com/ekene-ok/health-ad-compliance-checker) | Will this health ad get rejected, or break the law? | It flags the wording that breaks the rules, with no false alarms. But it only caught half of the new problems I gave it, so a person should still read every ad |
 
-- [Market Entry Investment Case](https://github.com/ekene-ok/market-entry-investment-case): should a delivery app launch in Atlantic Canada? Halifax only, and only if delivery costs stay near $9 an order. [Try the live app](https://ekene-market-entry.streamlit.app/)
-- [City Expansion Scorecard](https://github.com/ekene-ok/city-expansion-scorecard): where should an online marketplace launch next? Five cities stand out; recruiting local sellers first cuts delivery times by about a week
-- [Marketplace Supply Simulation](https://github.com/ekene-ok/marketplace-supply-simulation): how many couriers does a new city need? Scheduling for the lunch and dinner rush needs 30% fewer hours, plus a 9% safety buffer
-- [BNPL Launch Economics](https://github.com/ekene-ok/bnpl-launch-economics): who should a pay-over-time lender approve in a new country? The middle of three approval rules made 29% more profit per application. [Try the live simulator](https://ekene-ok.github.io/bnpl-launch-economics/)
-- [Mortgage Marketplace Levers](https://github.com/ekene-ok/mortgage-marketplace-levers): what should an online mortgage lender do when a rate drop floods it with leads? Cut paid leads only on days advisors fall behind
-- [New Vertical Launch Case](https://github.com/ekene-ok/new-vertical-launch-case): which renter task should an AI agent take on next? Leasing leads in fast-moving cities, maintenance in the slowest, priced on staff time saved
+## Other questions I got curious about
 
-## Skills
+These come from other industries, and each one ends with what I'd do.
 
-- **Analysis:** SQL, Python, R, Excel, testing and experiments, forecasting and simulation
-- **Tools:** Salesforce, Pendo, Gong, LeanData, Marketo, Jira, AI workflow automation
+- [Market Entry Investment Case](https://github.com/ekene-ok/market-entry-investment-case): should a delivery app launch in Atlantic Canada? Only in Halifax, and only if delivery costs stay near $9 an order. [Try the live app](https://ekene-market-entry.streamlit.app/)
+- [City Expansion Scorecard](https://github.com/ekene-ok/city-expansion-scorecard): where should an online marketplace launch next? Five cities stand out. Sign up local sellers first, and deliveries get there about a week sooner
+- [Marketplace Supply Simulation](https://github.com/ekene-ok/marketplace-supply-simulation): how many couriers does a new city need? Fewer than you'd think. Scheduling around lunch and dinner takes 30% fewer hours, and I'd keep a 9% cushion
+- [BNPL Launch Economics](https://github.com/ekene-ok/bnpl-launch-economics): who should a pay-over-time lender approve in a new country? The middle of the three rules I tested made 29% more profit per application. [Try the live simulator](https://ekene-ok.github.io/bnpl-launch-economics/)
+- [Mortgage Marketplace Levers](https://github.com/ekene-ok/mortgage-marketplace-levers): what should an online mortgage lender do when rates drop and leads flood in? Cut paid leads, but only on days the advisors fall behind
+- [New Vertical Launch Case](https://github.com/ekene-ok/new-vertical-launch-case): which renter task should an AI agent take on next? Leasing leads in cities that move fast, and maintenance in the slowest ones. I'd price it on the staff time it saves
 
-## Contact
+## What I work with
+
+- **Analysis:** SQL, Python, R, Excel, Tableau, Power BI, testing, forecasting and simulation
+- **Tools:** Salesforce, Pendo, Gong, LeanData, Marketo, HubSpot (working knowledge), Jira, AI workflow automation
+
+## Say hi
 
 [LinkedIn](https://linkedin.com/in/cnokafor) | ecnokafor@gmail.com
