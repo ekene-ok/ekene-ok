@@ -8,7 +8,7 @@ I started out helping healthcare clinics get set up on new software. Now I work 
 
 ## How to read my projects
 
-Each project starts with one question a leader might ask. You'll see the question, what I found, a chart or two, and what I'd do about it, all in plain language. If you want the technical side, open the section at the bottom of each page.
+Each project starts with one question a leader might ask. You'll see the question, what I found, a chart or two, and what I'd do about it. If you want the technical side, open the section at the bottom of each page.
 
 Most of these use made-up companies and made-up data, so nothing here comes from a real customer or employer. A few use real public data, and I say so when they do.
 
@@ -26,7 +26,7 @@ If you only look at a few, look at these. They're about getting leads to the rig
 | [Practitioner Referral Funnel](https://github.com/ekene-ok/practitioner-referral-funnel) | Where do practitioners get stuck before they refer patients, and who should a small team call? | Two in three never refer after their free sample. I'd call the types of practitioners a call really helps, not the keenest ones. You get four times the extra referrals from the same number of calls |
 | [Customer Value Emails](https://github.com/ekene-ok/customer-value-emails) | Do "here's your value" emails keep customers? | Yes, but only a third as much as the open rates make it look. They help the people who rarely open them the most, and they're worth about $894K a year |
 
-## Revenue operations and strategy
+## Revenue Operations and Strategy
 
 | Project | The question | What I found |
 |---|---|---|
