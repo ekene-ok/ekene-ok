@@ -44,9 +44,9 @@ If you only look at a few, look at these. They're about getting leads to the rig
 | Project | The question | What I found |
 |---|---|---|
 | [SaaS Cross-Sell Playbook](https://github.com/ekene-ok/saas-cross-sell-playbook) | Is selling add-ons where the money is? | No. Add-ons are worth about $12K a year. Keeping new fiber customers is worth $611K |
-| [Customer ROI Model](https://github.com/ekene-ok/customer-roi-model) | Can we show each customer what they're getting, and does it help keep them? | Customers who get back 3x or more renew at 85% or higher. Under 1x, it's 45%. [Try the live app](https://customer-roi-model.streamlit.app/) |
+| [Customer ROI Model](https://github.com/ekene-ok/customer-roi-model) | Can we show each customer what they're getting, and does it help keep them? | Customers who get back 3x or more renew at 85% or higher. Under 1x, it's 45%. [Try the live app](https://ekene-ok.github.io/customer-roi-model/) |
 | [Trial Activation Milestone](https://github.com/ekene-ok/trial-activation-milestone) | What makes a free trial turn into a customer? | Sending a first invoice by day 3. About 40% of those trials pay, compared to 9% for trials that never send one |
-| [Campaign Uplift Targeting](https://github.com/ekene-ok/campaign-uplift-targeting) | Is it worth sending each customer a different email? | Not for email. One good email to everyone gets you almost all of the benefit. [Try the live app](https://ekene-uplift-targeting.streamlit.app/) |
+| [Campaign Uplift Targeting](https://github.com/ekene-ok/campaign-uplift-targeting) | Is it worth sending each customer a different email? | Not for email. One good email to everyone gets you almost all of the benefit. [Try the live app](https://ekene-ok.github.io/campaign-uplift-targeting/) |
 | [Advertiser Activation Triggers](https://github.com/ekene-ok/advertiser-activation-triggers) | When should an ad platform message a new advertiser? | When they get stuck. That led to 56% more first campaigns that work than emails on set days, with 62% fewer messages. The set-day emails got people to launch, but those campaigns rarely worked |
 | [Buying Signal Agent](https://github.com/ekene-ok/buying-signal-agent) | Can AI spot small businesses that are ready to buy from what they post? | On test posts, yes. It found all 54 buyers with one false alarm, so you read 1 post per buyer instead of 3.9. It runs in Python or n8n |
 
@@ -63,7 +63,7 @@ If you only look at a few, look at these. They're about getting leads to the rig
 
 These come from other industries, and each one ends with what I'd do.
 
-- [Market Entry Investment Case](https://github.com/ekene-ok/market-entry-investment-case): should a delivery app launch in Atlantic Canada? Only in Halifax, and only if delivery costs stay near $9 an order. [Try the live app](https://ekene-market-entry.streamlit.app/)
+- [Market Entry Investment Case](https://github.com/ekene-ok/market-entry-investment-case): should a delivery app launch in Atlantic Canada? Only in Halifax, and only if delivery costs stay near $9 an order. [Try the live app](https://ekene-ok.github.io/market-entry-investment-case/)
 - [City Expansion Scorecard](https://github.com/ekene-ok/city-expansion-scorecard): where should an online marketplace launch next? Five cities stand out. Sign up local sellers first, and deliveries get there about a week sooner
 - [Marketplace Supply Simulation](https://github.com/ekene-ok/marketplace-supply-simulation): how many couriers does a new city need? Fewer than you'd think. Scheduling around lunch and dinner takes 30% fewer hours, and I'd keep a 9% cushion
 - [BNPL Launch Economics](https://github.com/ekene-ok/bnpl-launch-economics): who should a pay-over-time lender approve in a new country? The middle of the three rules I tested made 29% more profit per application. [Try the live simulator](https://ekene-ok.github.io/bnpl-launch-economics/)
